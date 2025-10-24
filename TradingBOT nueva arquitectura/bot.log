@@ -1,0 +1,163 @@
+2025-10-24 10:57:32,436 - root - INFO - Logging configurado.
+2025-10-24 10:57:32,456 - rl_core.rl_agent - CRITICAL - No se encontró el modelo guardado en rl_forex_model.zip
+2025-10-24 10:58:57,559 - root - INFO - Logging configurado.
+2025-10-24 10:58:57,559 - __main__ - INFO - --- INICIANDO ENTRENAMIENTO DEL AGENTE RL ---
+2025-10-24 10:58:57,561 - __main__ - INFO - Configuración 'config.yaml' cargada.
+2025-10-24 10:58:57,566 - rl_core.rl_processor - INFO - Cargando datos desde DAT_ASCII_EURUSD_M1_2023.csv...
+2025-10-24 10:58:58,288 - rl_core.rl_processor - INFO - Calculando características...
+2025-10-24 10:58:58,367 - rl_core.rl_processor - INFO - Datos procesados. Filas listas para entrenar: 322398
+2025-10-24 10:58:58,368 - __main__ - INFO - Creando entorno de RL...
+2025-10-24 10:58:58,375 - rl_core.rl_agent - INFO - Iniciando entrenamiento del Agente DQN...
+2025-10-24 10:59:05,416 - __main__ - CRITICAL - Ocurrió un error durante el entrenamiento: Trying to log data to tensorboard but tensorboard is not installed.
+Traceback (most recent call last):
+  File "c:\Users\andre\Desktop\BOT\TradingBOT nueva arquitectura\train_rl.py", line 62, in main
+    agent.train(env)
+  File "c:\Users\andre\Desktop\BOT\TradingBOT nueva arquitectura\rl_core\rl_agent.py", line 56, in train
+    self.model.learn(
+  File "C:\Users\andre\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\stable_baselines3\dqn\dqn.py", line 272, in learn
+    return super().learn(
+           ^^^^^^^^^^^^^^
+  File "C:\Users\andre\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\stable_baselines3\common\off_policy_algorithm.py", line 321, in learn
+    total_timesteps, callback = self._setup_learn(
+                                ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\andre\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\stable_baselines3\common\off_policy_algorithm.py", line 304, in _setup_learn
+    return super()._setup_learn(
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\andre\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\stable_baselines3\common\base_class.py", line 431, in _setup_learn
+    self._logger = utils.configure_logger(self.verbose, self.tensorboard_log, tb_log_name, reset_num_timesteps)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\andre\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\stable_baselines3\common\utils.py", line 287, in configure_logger
+    raise ImportError("Trying to log data to tensorboard but tensorboard is not installed.")
+ImportError: Trying to log data to tensorboard but tensorboard is not installed.
+2025-10-24 10:59:05,428 - __main__ - INFO - --- ENTRENAMIENTO FINALIZADO ---
+2025-10-24 11:01:46,822 - root - INFO - Logging configurado.
+2025-10-24 11:01:46,822 - __main__ - INFO - --- INICIANDO ENTRENAMIENTO DEL AGENTE RL ---
+2025-10-24 11:01:46,839 - __main__ - INFO - Configuración 'config.yaml' cargada.
+2025-10-24 11:01:46,839 - rl_core.rl_processor - INFO - Cargando datos desde DAT_ASCII_EURUSD_M1_2023.csv...
+2025-10-24 11:01:47,519 - rl_core.rl_processor - INFO - Calculando características...
+2025-10-24 11:01:47,592 - rl_core.rl_processor - INFO - Datos procesados. Filas listas para entrenar: 322398
+2025-10-24 11:01:47,594 - __main__ - INFO - Creando entorno de RL...
+2025-10-24 11:01:47,600 - rl_core.rl_agent - INFO - Iniciando entrenamiento del Agente DQN...
+2025-10-24 11:02:54,051 - rl_core.rl_agent - INFO - Entrenamiento completado. Modelo guardado en rl_forex_model.zip
+2025-10-24 11:02:54,051 - __main__ - INFO - --- ENTRENAMIENTO FINALIZADO ---
+2025-10-24 11:03:23,992 - root - INFO - Logging configurado.
+2025-10-24 11:03:25,057 - rl_core.rl_agent - INFO - Agente RL cargado desde rl_forex_model.zip
+2025-10-24 11:03:28,324 - pyrobot.broker - INFO - Conexión MT5 establecida para login 1511879566 en FTMO-Demo
+2025-10-24 11:03:28,324 - __main__ - INFO - Estado sincronizado. Sin posición abierta.
+2025-10-24 11:03:28,324 - __main__ - INFO - --- BOT RL INICIADO --- Operando EURUSD ---
+2025-10-24 11:03:30,610 - __main__ - INFO - Iniciando ciclo: 2025-10-24 11:03:30
+2025-10-24 11:03:30,617 - __main__ - INFO - ACCIÓN: Abrir COMPRA
+2025-10-24 11:03:30,617 - __main__ - INFO - Ciclo completado en: 0.01s
+2025-10-24 11:04:00,636 - __main__ - INFO - Iniciando ciclo: 2025-10-24 11:04:00
+2025-10-24 11:04:00,636 - __main__ - INFO - ACCIÓN: Cerrar COMPRA y abrir VENTA
+2025-10-24 11:04:00,636 - __main__ - INFO - Ciclo completado en: 0.00s
+2025-10-24 11:05:00,681 - __main__ - INFO - Iniciando ciclo: 2025-10-24 11:05:00
+2025-10-24 11:05:00,688 - __main__ - INFO - ACCIÓN: MANTENER (Posición actual: -1)
+2025-10-24 11:05:00,688 - __main__ - INFO - Ciclo completado en: 0.01s
+2025-10-24 11:06:00,714 - __main__ - INFO - Iniciando ciclo: 2025-10-24 11:06:00
+2025-10-24 11:06:00,720 - __main__ - INFO - ACCIÓN: MANTENER (Posición actual: -1)
+2025-10-24 11:06:00,720 - __main__ - INFO - Ciclo completado en: 0.01s
+2025-10-24 11:07:00,754 - __main__ - INFO - Iniciando ciclo: 2025-10-24 11:07:00
+2025-10-24 11:07:00,759 - __main__ - INFO - ACCIÓN: Cerrar VENTA y abrir COMPRA
+2025-10-24 11:07:00,759 - __main__ - INFO - Ciclo completado en: 0.00s
+2025-10-24 11:08:00,796 - __main__ - INFO - Iniciando ciclo: 2025-10-24 11:08:00
+2025-10-24 11:08:00,802 - __main__ - INFO - ACCIÓN: MANTENER (Posición actual: 1)
+2025-10-24 11:08:00,802 - __main__ - INFO - Ciclo completado en: 0.01s
+2025-10-24 11:09:00,832 - __main__ - INFO - Iniciando ciclo: 2025-10-24 11:09:00
+2025-10-24 11:09:00,838 - __main__ - INFO - ACCIÓN: MANTENER (Posición actual: 1)
+2025-10-24 11:09:00,838 - __main__ - INFO - Ciclo completado en: 0.01s
+2025-10-24 11:10:00,870 - __main__ - INFO - Iniciando ciclo: 2025-10-24 11:10:00
+2025-10-24 11:10:00,870 - __main__ - INFO - ACCIÓN: MANTENER (Posición actual: 1)
+2025-10-24 11:10:00,870 - __main__ - INFO - Ciclo completado en: 0.00s
+2025-10-24 11:11:00,911 - __main__ - INFO - Iniciando ciclo: 2025-10-24 11:11:00
+2025-10-24 11:11:00,919 - __main__ - INFO - ACCIÓN: MANTENER (Posición actual: 1)
+2025-10-24 11:11:00,920 - __main__ - INFO - Ciclo completado en: 0.01s
+2025-10-24 11:12:00,945 - __main__ - INFO - Iniciando ciclo: 2025-10-24 11:12:00
+2025-10-24 11:12:00,945 - __main__ - INFO - ACCIÓN: MANTENER (Posición actual: 1)
+2025-10-24 11:12:00,945 - __main__ - INFO - Ciclo completado en: 0.00s
+2025-10-24 11:13:00,988 - __main__ - INFO - Iniciando ciclo: 2025-10-24 11:13:00
+2025-10-24 11:13:00,997 - __main__ - INFO - ACCIÓN: MANTENER (Posición actual: 1)
+2025-10-24 11:13:00,998 - __main__ - INFO - Ciclo completado en: 0.01s
+2025-10-24 11:14:00,025 - __main__ - INFO - Iniciando ciclo: 2025-10-24 11:14:00
+2025-10-24 11:14:00,025 - __main__ - INFO - ACCIÓN: MANTENER (Posición actual: 1)
+2025-10-24 11:14:00,025 - __main__ - INFO - Ciclo completado en: 0.00s
+2025-10-24 11:15:00,070 - __main__ - INFO - Iniciando ciclo: 2025-10-24 11:15:00
+2025-10-24 11:15:00,070 - __main__ - INFO - ACCIÓN: MANTENER (Posición actual: 1)
+2025-10-24 11:15:00,070 - __main__ - INFO - Ciclo completado en: 0.00s
+2025-10-24 11:16:00,117 - __main__ - INFO - Iniciando ciclo: 2025-10-24 11:16:00
+2025-10-24 11:16:00,127 - __main__ - INFO - ACCIÓN: MANTENER (Posición actual: 1)
+2025-10-24 11:16:00,127 - __main__ - INFO - Ciclo completado en: 0.01s
+2025-10-24 11:17:00,163 - __main__ - INFO - Iniciando ciclo: 2025-10-24 11:17:00
+2025-10-24 11:17:00,163 - __main__ - INFO - ACCIÓN: MANTENER (Posición actual: 1)
+2025-10-24 11:17:00,163 - __main__ - INFO - Ciclo completado en: 0.00s
+2025-10-24 11:18:00,209 - __main__ - INFO - Iniciando ciclo: 2025-10-24 11:18:00
+2025-10-24 11:18:00,211 - __main__ - INFO - ACCIÓN: MANTENER (Posición actual: 1)
+2025-10-24 11:18:00,211 - __main__ - INFO - Ciclo completado en: 0.00s
+2025-10-24 11:19:00,248 - __main__ - INFO - Iniciando ciclo: 2025-10-24 11:19:00
+2025-10-24 11:19:00,248 - __main__ - INFO - ACCIÓN: MANTENER (Posición actual: 1)
+2025-10-24 11:19:00,248 - __main__ - INFO - Ciclo completado en: 0.00s
+2025-10-24 11:20:00,278 - __main__ - INFO - Iniciando ciclo: 2025-10-24 11:20:00
+2025-10-24 11:20:00,285 - __main__ - INFO - ACCIÓN: Cerrar COMPRA y abrir VENTA
+2025-10-24 11:20:00,285 - __main__ - INFO - Ciclo completado en: 0.01s
+2025-10-24 11:21:00,317 - __main__ - INFO - Iniciando ciclo: 2025-10-24 11:21:00
+2025-10-24 11:21:00,321 - __main__ - INFO - ACCIÓN: Cerrar VENTA y abrir COMPRA
+2025-10-24 11:21:00,321 - __main__ - INFO - Ciclo completado en: 0.00s
+2025-10-24 11:22:00,351 - __main__ - INFO - Iniciando ciclo: 2025-10-24 11:22:00
+2025-10-24 11:22:00,363 - __main__ - INFO - ACCIÓN: Mantener COMPRA
+2025-10-24 11:22:00,363 - __main__ - INFO - Ciclo completado en: 0.01s
+2025-10-24 11:23:00,390 - __main__ - INFO - Iniciando ciclo: 2025-10-24 11:23:00
+2025-10-24 11:23:00,396 - __main__ - INFO - ACCIÓN: Mantener COMPRA
+2025-10-24 11:23:00,397 - __main__ - INFO - Ciclo completado en: 0.01s
+2025-10-24 11:24:00,426 - __main__ - INFO - Iniciando ciclo: 2025-10-24 11:24:00
+2025-10-24 11:24:00,434 - __main__ - INFO - ACCIÓN: Mantener COMPRA
+2025-10-24 11:24:00,434 - __main__ - INFO - Ciclo completado en: 0.01s
+2025-10-24 11:25:00,461 - __main__ - INFO - Iniciando ciclo: 2025-10-24 11:25:00
+2025-10-24 11:25:00,468 - __main__ - INFO - ACCIÓN: Cerrar COMPRA y abrir VENTA
+2025-10-24 11:25:00,469 - __main__ - INFO - Ciclo completado en: 0.01s
+2025-10-24 11:25:50,989 - root - INFO - Logging configurado.
+2025-10-24 11:25:50,990 - __main__ - INFO - --- INICIANDO ENTRENAMIENTO DEL AGENTE RL ---
+2025-10-24 11:25:51,004 - __main__ - INFO - Configuración 'config.yaml' cargada.
+2025-10-24 11:25:51,005 - rl_core.rl_processor - INFO - Cargando 40 archivos CSV desde c:\Users\andre\Desktop\BOT\TradingBOT nueva arquitectura\rl_core\..\csv_data...
+2025-10-24 11:26:22,695 - rl_core.rl_processor - INFO - Datos CSV unificados. Total de filas: 1867700
+2025-10-24 11:26:22,695 - rl_core.rl_processor - INFO - Calculando características...
+2025-10-24 11:26:23,398 - rl_core.rl_processor - INFO - Datos procesados. Filas listas para entrenar: 1867220
+2025-10-24 11:26:23,431 - __main__ - INFO - Creando entorno de RL...
+2025-10-24 11:26:23,444 - rl_core.rl_agent - INFO - Iniciando entrenamiento del Agente PPO...
+2025-10-24 12:40:16,339 - rl_core.rl_agent - INFO - Entrenamiento completado. Modelo guardado en rl_forex_model_ppo.zip
+2025-10-24 12:40:16,339 - __main__ - INFO - --- ENTRENAMIENTO FINALIZADO ---
+2025-10-24 12:48:27,025 - root - INFO - Logging configurado.
+2025-10-24 12:48:28,168 - rl_core.rl_agent - INFO - Agente RL (PPO) cargado desde rl_forex_model_ppo.zip
+2025-10-24 12:48:28,305 - pyrobot.broker - INFO - Conexión MT5 establecida para login 1511879566 en FTMO-Demo
+2025-10-24 12:48:28,305 - __main__ - INFO - Estado sincronizado. Sin posición abierta.
+2025-10-24 12:48:28,305 - __main__ - INFO - --- BOT RL INICIADO --- Operando EURUSD ---
+2025-10-24 12:48:28,622 - __main__ - INFO - Iniciando ciclo: 2025-10-24 12:48:28
+2025-10-24 12:48:28,664 - __main__ - INFO - ACCIÓN: Abrir VENTA
+2025-10-24 12:48:28,664 - __main__ - INFO - Ciclo completado en: 0.04s
+2025-10-24 12:49:00,687 - __main__ - INFO - Iniciando ciclo: 2025-10-24 12:49:00
+2025-10-24 12:49:00,705 - __main__ - INFO - ACCIÓN: Mantener VENTA
+2025-10-24 12:49:00,705 - __main__ - INFO - Ciclo completado en: 0.02s
+2025-10-24 12:50:00,739 - __main__ - INFO - Iniciando ciclo: 2025-10-24 12:50:00
+2025-10-24 12:50:00,754 - __main__ - INFO - ACCIÓN: Mantener VENTA
+2025-10-24 12:50:00,754 - __main__ - INFO - Ciclo completado en: 0.02s
+2025-10-24 12:51:00,787 - __main__ - INFO - Iniciando ciclo: 2025-10-24 12:51:00
+2025-10-24 12:51:00,798 - __main__ - INFO - ACCIÓN: Mantener VENTA
+2025-10-24 12:51:00,798 - __main__ - INFO - Ciclo completado en: 0.01s
+2025-10-24 12:52:26,508 - root - INFO - Logging configurado.
+2025-10-24 12:52:27,585 - rl_core.rl_agent - INFO - Agente RL (PPO) cargado desde rl_forex_model_ppo.zip
+2025-10-24 12:52:29,557 - pyrobot.broker - INFO - Conexión MT5 establecida para login 1511879566 en FTMO-Demo
+2025-10-24 12:52:29,557 - __main__ - INFO - Estado sincronizado. Sin posición abierta.
+2025-10-24 12:52:29,557 - __main__ - INFO - --- BOT RL INICIADO --- Operando EURUSD ---
+2025-10-24 12:52:29,877 - __main__ - INFO - Iniciando ciclo: 2025-10-24 12:52:29
+2025-10-24 12:52:29,877 - __main__ - INFO - Estado sincronizado. Sin posición abierta.
+2025-10-24 12:52:29,889 - __main__ - INFO - ACCIÓN: Abrir VENTA
+2025-10-24 12:52:29,890 - pyrobot.broker - INFO - Intentando abrir orden 1 para EURUSD...
+2025-10-24 12:52:30,058 - pyrobot.broker - INFO - ¡ORDEN EJECUTADA! EURUSD Vol: 0.01 a 0.0
+2025-10-24 12:52:30,058 - __main__ - INFO - Ciclo completado en: 0.18s
+2025-10-24 12:53:00,079 - __main__ - INFO - Iniciando ciclo: 2025-10-24 12:53:00
+2025-10-24 12:53:00,079 - __main__ - INFO - Estado sincronizado. Posición actual: -1
+2025-10-24 12:53:00,092 - __main__ - INFO - ACCIÓN: Cerrar VENTA y abrir COMPRA
+2025-10-24 12:53:00,092 - pyrobot.broker - INFO - Intentando cerrar posición para EURUSD...
+2025-10-24 12:53:00,267 - pyrobot.broker - INFO - ¡POSICIÓN CERRADA! EURUSD Ticket: 333501092 a 0.0
+2025-10-24 12:53:00,269 - pyrobot.broker - INFO - Intentando abrir orden 0 para EURUSD...
+2025-10-24 12:53:00,440 - pyrobot.broker - INFO - ¡ORDEN EJECUTADA! EURUSD Vol: 0.01 a 0.0
+2025-10-24 12:53:00,440 - __main__ - INFO - Ciclo completado en: 0.36s

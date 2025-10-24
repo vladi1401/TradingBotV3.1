@@ -1,0 +1,42 @@
+# -------------------------------------
+# CONFIGURACIÓN DEL ROBOT DE TRADING (ROBUSTO)
+# -------------------------------------
+
+# Credenciales (igual que antes)
+mt5_credentials:
+  default_login: 1511879566
+  default_pass: "E97xsv?Q"
+  default_server: "FTMO-Demo"
+
+# Configuración del Bot (simplificado para 1 par)
+trading:
+  ticker: 'EURUSD'
+  interval_mt5: "TIMEFRAME_M1"
+
+# Configuración del Entorno y Agente de RL
+rl_params:
+  # Parámetros del Entorno
+  # --- ELIMINADO --- No más 'training_csv'. El bot cargará TODOS los CSV.
+  spread_cost_pips: 1.5   # Costo (spread) en pips por cada operación
+  balance_inicial: 10000
+  reward_history_window: 100 # Ventana para calcular la volatilidad (para la recompensa)
+  
+  # Parámetros del Agente (Stable-Baselines3)
+  algorithm: "PPO"          # --- CAMBIADO --- Usamos PPO, más estable que DQN
+  policy: "MlpPolicy"       # Tipo de Red Neuronal (Multi-Layer Perceptron)
+  total_timesteps: 5000000  # --- AUMENTADO --- 5 Millones de pasos para un entrenamiento robusto
+  
+  # Parámetros específicos de PPO (reemplazan a los de DQN)
+  ppo_n_steps: 2048
+  ppo_batch_size: 64
+  ppo_n_epochs: 10
+  
+  model_save_path: "rl_forex_model_ppo.zip" # Nuevo nombre de archivo
+  tensorboard_log: "./tensorboard_logs_ppo/"
+
+# Configuración de Características (Features)
+features:
+  ema_window: 20
+  rsi_window: 14
+  atr_window: 14
+  momentum_windows: [30, 60, 120, 240, 480] # Añadimos más ventanas
